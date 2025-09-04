@@ -1,0 +1,3 @@
+[submodule "src/main/cpp/external/pqmagic-wrapper"]
+	path = src/main/cpp/external/pqmagic-wrapper
+	url = https://github.com/Litt1eQ/pqmagic-wrapper
